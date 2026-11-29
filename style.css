@@ -1,0 +1,21 @@
+:root{--bg:#ffffff;--fg:#0a1a3a;--btn:#0a2a8a;--on:#ffffff;--sub:#3a4a6a;--ring:#ffb800;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05070d;--fg:#ffffff;--btn:#ffcf1f;--on:#05070d;--sub:#c9d1e6;--ring:#ffffff}}
+:root[data-theme="dark"]{--bg:#05070d;--fg:#ffffff;--btn:#ffcf1f;--on:#05070d;--sub:#c9d1e6;--ring:#ffffff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+main{height:100%;overflow-y:auto;display:flex;flex-direction:column;padding:16px;gap:12px}
+h1{margin:0;font-size:1.25rem;font-weight:700;letter-spacing:.01em}
+#msg{margin:0;font-size:1.5rem;line-height:1.35;min-height:5.4em;max-width:60ch}
+#mic{flex:1;border:0;border-radius:28px;background:var(--btn);color:var(--on);font:inherit;font-size:2rem;font-weight:700;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;min-height:50vh}
+#mic:focus-visible{outline:6px solid var(--ring);outline-offset:4px}
+#mic[data-s="listen"]{box-shadow:0 0 0 8px var(--ring)}
+#mic[data-s="scan"]{box-shadow:0 0 0 8px var(--ring);font-style:italic}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#vid{position:absolute;width:2px;height:2px;opacity:0;pointer-events:none}
+#dbg{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--sub);white-space:pre-wrap;margin:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.note{margin:0;font-size:1rem;line-height:1.4;color:var(--sub);max-width:60ch}
+body.scanning #vid{position:static;width:100%;height:38vh;flex:none;opacity:1;object-fit:cover;border-radius:20px;outline:4px solid var(--ring);pointer-events:auto}
+body.scanning #mic{min-height:22vh;font-size:1.5rem}
+h1 small{font-size:.6em;font-weight:400;color:var(--sub)}

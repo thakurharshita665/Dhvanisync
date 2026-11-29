@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DhvaniSync</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>DhvaniSync <small>build 10</small></h1>
+  <p id="msg">Tap anywhere or press space to start.</p>
+  <p id="note" class="note" hidden></p>
+  <p id="stat" class="note" hidden></p>
+  <video id="vid" playsinline muted autoplay></video>
+  <button id="mic" type="button" data-s="idle" aria-label="DhvaniSync. Tap to start. Press and hold to answer no.">Tap to start</button>
+  <pre id="dbg" hidden></pre>
+  <div id="live" class="sr" aria-live="polite"></div>
+</main>
+<script src="vendor/jsQR.js"></script>
+<script>if(typeof jsQR==='undefined')document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"><\/scr'+'ipt>')</script>
+<script src="vendor/zxing.min.js"></script>
+<script>if(typeof ZXing==='undefined')document.write('<scr'+'ipt src="https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"><\/scr'+'ipt>')</script>
+<script src="parser.js"></script>
+<script src="speech.js"></script>
+<script src="scanner.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
