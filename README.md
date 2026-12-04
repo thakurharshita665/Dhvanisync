@@ -4,7 +4,7 @@ Team: Harshita Thakur, Aditi Singh, Atharva Raghuvanshi
 
 A voice-first accessibility prototype for visually impaired and low-vision people in India. It helps the user find, scan, and verify a UPI QR code before paying: the app guides the camera by voice, reads the payee name and amount aloud in Hindi (English fallback), and asks for a spoken yes or no. After a yes, one tap opens the user's UPI app with the scanned payment link.
 
-It is a prototype of a feature meant to live inside UPI apps. It does not move money and it does not detect fraud. It only reads aloud what the QR code says, so the user can decide.
+
 
 ## Run with Docker (one command)
 ```
